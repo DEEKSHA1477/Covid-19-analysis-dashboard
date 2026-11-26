@@ -22,8 +22,12 @@ An end-to-end data analytics project. It takes **4+ years of global COVID-19 dat
 - **SQLite star schema** (`countries`, `covid_daily`, `aggregates`) with 10 analytical SQL
   queries, including window functions (`ROW_NUMBER`, `RANK`, `LAG`) and CTEs.
 - **8 publication-quality Matplotlib charts** that use one colour-blind-safe theme.
-- **Interactive Streamlit + Plotly dashboard:** KPI cards, 7-day trend, choropleth, top-10
-  ranking, vaccination progress, and filters for continent, country and date.
+- **Interactive Streamlit + Plotly dashboard** organised into six tabs (Trends, World map,
+  Rankings, Compare countries, Vaccination, Data):
+  - KPI cards with sparklines
+  - one-click time presets and a reset button
+  - per-million country comparison with stable colours
+  - a searchable data table you can download
 - **Power BI guide** with a data model, about 20 DAX measures and a matching theme.
 
 ## Tech stack
@@ -166,7 +170,8 @@ Full report with charts: **[reports/insights.md](reports/insights.md)**
 | | |
 |---|---|
 | Dashboard overview | ![Dashboard](reports/screenshots/dashboard_overview.png) |
-| Dashboard filtered (e.g. Europe) | *placeholder: add `reports/screenshots/dashboard_filtered.png`* |
+| Compare countries tab | ![Compare](reports/screenshots/dashboard_compare.png) |
+| Vaccination tab | ![Vaccination](reports/screenshots/dashboard_vaccination.png) |
 | Power BI version | *placeholder: add `reports/screenshots/powerbi.png`* |
 
 ### Sample charts
