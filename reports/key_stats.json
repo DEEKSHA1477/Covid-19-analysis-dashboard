@@ -1,0 +1,172 @@
+{
+  "date_range": [
+    "2020-01-01",
+    "2024-08-14"
+  ],
+  "n_countries": 239,
+  "global_total_cases": 775866783,
+  "global_total_deaths": 7057132,
+  "global_cfr_pct": 0.91,
+  "global_case_waves": {
+    "2021-01-10": 715374,
+    "2021-04-25": 813713,
+    "2021-08-22": 657012,
+    "2022-01-23": 3363088,
+    "2022-07-31": 1029244,
+    "2022-12-25": 6319461
+  },
+  "global_death_waves": {
+    "2020-04-19": 7137,
+    "2020-08-09": 6527,
+    "2021-01-24": 14817,
+    "2021-05-02": 13715,
+    "2021-08-22": 10204,
+    "2022-02-13": 10922,
+    "2023-02-05": 9955
+  },
+  "cases_by_year": {
+    "2020": 80317671,
+    "2021": 200298480,
+    "2022": 424017377,
+    "2023": 69238166,
+    "2024": 2063363
+  },
+  "deaths_by_year": {
+    "2020": 1897584,
+    "2021": 3549359,
+    "2022": 1249137,
+    "2023": 322712,
+    "2024": 42302
+  },
+  "top10_cases": {
+    "United States": 103436829,
+    "China": 99373219,
+    "India": 45041748,
+    "France": 38997490,
+    "Germany": 38437756,
+    "Brazil": 37511921,
+    "South Korea": 34571873,
+    "Japan": 33803572,
+    "Italy": 26781078,
+    "United Kingdom": 24974629
+  },
+  "top10_deaths_per_million_1M_plus": {
+    "Peru": 6490.0,
+    "Bulgaria": 5706.0,
+    "Bosnia and Herzegovina": 5069.0,
+    "Hungary": 4921.0,
+    "North Macedonia": 4766.0,
+    "Slovenia": 4756.0,
+    "Croatia": 4653.0,
+    "Georgia": 4580.0,
+    "Czechia": 4146.0,
+    "Latvia": 4039.0
+  },
+  "continents": {
+    "Africa": {
+      "cases": 13145380.0,
+      "deaths": 259117.0,
+      "pop": 1426736614,
+      "deaths_per_million": 181.62,
+      "cfr": 1.97
+    },
+    "Asia": {
+      "cases": 301499099.0,
+      "deaths": 1637249.0,
+      "pop": 4721838226,
+      "deaths_per_million": 346.74,
+      "cfr": 0.54
+    },
+    "Europe": {
+      "cases": 252916868.0,
+      "deaths": 2102483.0,
+      "pop": 747411270,
+      "deaths_per_million": 2813.02,
+      "cfr": 0.83
+    },
+    "North America": {
+      "cases": 124492666.0,
+      "deaths": 1671178.0,
+      "pop": 600323657,
+      "deaths_per_million": 2783.8,
+      "cfr": 1.34
+    },
+    "Oceania": {
+      "cases": 15003352.0,
+      "deaths": 32918.0,
+      "pop": 45038907,
+      "deaths_per_million": 730.88,
+      "cfr": 0.22
+    },
+    "South America": {
+      "cases": 68809418.0,
+      "deaths": 1354187.0,
+      "pop": 436816679,
+      "deaths_per_million": 3100.13,
+      "cfr": 1.97
+    }
+  },
+  "cfr_at_dates": {
+    "2020-06-01": 6.815,
+    "2021-06-01": 2.189,
+    "2022-06-01": 1.199,
+    "2023-06-01": 0.906,
+    "2024-06-01": 0.909
+  },
+  "vax_pct_end_2023": {
+    "Africa": 39.1,
+    "Asia": 78.5,
+    "Europe": 70.1,
+    "North America": 76.9,
+    "Oceania": 64.9,
+    "South America": 86.0
+  },
+  "highest_cfr_100k_cases": {
+    "Afghanistan": 3.4,
+    "Bosnia and Herzegovina": 4.06,
+    "Mexico": 4.39,
+    "Egypt": 4.81,
+    "Peru": 4.88
+  },
+  "lowest_cfr_100k_cases": {
+    "Singapore": 0.067,
+    "South Korea": 0.104,
+    "China": 0.123,
+    "Qatar": 0.134,
+    "New Zealand": 0.162
+  },
+  "country_peaks": {
+    "United States": {
+      "date": "2022-01-16",
+      "cases_7day_avg": 807276
+    },
+    "China": {
+      "date": "2022-12-25",
+      "cases_7day_avg": 5782211
+    },
+    "India": {
+      "date": "2021-05-09",
+      "cases_7day_avg": 391280
+    },
+    "France": {
+      "date": "2022-01-23",
+      "cases_7day_avg": 345292
+    },
+    "Germany": {
+      "date": "2022-03-27",
+      "cases_7day_avg": 226984
+    },
+    "Brazil": {
+      "date": "2022-01-30",
+      "cases_7day_avg": 183289
+    }
+  },
+  "peak_month_by_continent": {
+    "Africa": "2022-01",
+    "Asia": "2022-12",
+    "Europe": "2022-01",
+    "North America": "2022-01",
+    "Oceania": "2022-01",
+    "South America": "2022-01"
+  }
+}
