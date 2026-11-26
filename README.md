@@ -6,7 +6,6 @@ An end-to-end data analytics project. It takes **4+ years of global COVID-19 dat
 
 ![Dashboard overview](reports/screenshots/dashboard_overview.png)
 
----
 
 ## Highlights
 
