@@ -85,8 +85,10 @@ cd covid-dashboard
 python -m venv venv
 venv\Scripts\activate          # Windows
 # source venv/bin/activate     # macOS / Linux
-pip install -r requirements.txt
+python -m pip install -r requirements.txt
 ```
+
+> Run every command below from inside the `covid-dashboard` folder.
 
 **2. Run the pipeline** (about 1 minute in total)
 ```bash
@@ -105,15 +107,25 @@ python src/run_queries.py   # -> reports/sql_results.md
 
 **3. Launch the dashboard**
 ```bash
-streamlit run dashboard/app.py
+python -m streamlit run dashboard/app.py
 ```
 Then open <http://localhost:8501>.
 
 **4. Explore the notebook** (optional)
 ```bash
 python -m ipykernel install --user --name covid-dashboard
-jupyter notebook notebooks/eda.ipynb
+python -m notebook notebooks/eda.ipynb
 ```
+
+### Troubleshooting
+
+| Error | Fix |
+|---|---|
+| `An Application Control policy has blocked this file` / `streamlit.exe` blocked | Windows Smart App Control blocks the unsigned `.exe` launchers that pip creates in `venv\Scripts`. Use the `python -m ...` form of each command (`python -m streamlit`, `python -m pip`, `python -m notebook`) |
+| `running scripts is disabled on this system` (activating the venv in PowerShell) | Run `Set-ExecutionPolicy -Scope CurrentUser RemoteSigned` once, or skip activation and call `venv\Scripts\python.exe -m streamlit run dashboard/app.py` directly |
+| `File does not exist: dashboard/app.py` | You are in the wrong folder. `cd covid-dashboard` first |
+| `Data file not found` in the dashboard | Run the pipeline (step 2) first; data files are not stored in git |
+| `No module named ...` | The venv isn't active. Activate it, or use `venv\Scripts\python.exe` explicitly |
 
 ## Pipeline details
 
