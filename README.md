@@ -123,6 +123,7 @@ python -m notebook notebooks/eda.ipynb
 |---|---|
 | `An Application Control policy has blocked this file` / `streamlit.exe` blocked | Windows Smart App Control blocks the unsigned `.exe` launchers that pip creates in `venv\Scripts`. Use the `python -m ...` form of each command (`python -m streamlit`, `python -m pip`, `python -m notebook`) |
 | `running scripts is disabled on this system` (activating the venv in PowerShell) | Run `Set-ExecutionPolicy -Scope CurrentUser RemoteSigned` once, or skip activation and call `venv\Scripts\python.exe -m streamlit run dashboard/app.py` directly |
+| Browser says *failed to load* / *unable to connect*, terminal shows `Email:` | Streamlit's first-run prompt is waiting for input. Press Enter in the terminal. (`.streamlit/config.toml` sets `headless = true` to skip it.) |
 | `File does not exist: dashboard/app.py` | You are in the wrong folder. `cd covid-dashboard` first |
 | `Data file not found` in the dashboard | Run the pipeline (step 2) first; data files are not stored in git |
 | `No module named ...` | The venv isn't active. Activate it, or use `venv\Scripts\python.exe` explicitly |
